@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reinventa50+ | Tu reinicio profesional después de los 50</title>
+  <!-- Tailwind CSS desde CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Fuentes: Inter (texto) + Montserrat (títulos) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <!-- Estilos personalizados -->
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    .font-montserrat {
+      font-family: 'Montserrat', sans-serif;
+    }
+    .hero-bg {
+      background-image: url('hero.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      opacity: 0.9;
+    }
+    .btn-primary {
+      background-color: #3b82f6;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 6px rgba(59, 130, 246, 0.2);
+    }
+    .btn-primary:hover {
+      background-color: #2563eb;
+      transform: translateY(-2px);
+    }
+    .card {
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 24px;
+      transition: all 0.3s ease;
+    }
+    .card:hover {
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      transform: translateY(-5px);
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 leading-relaxed">
+
+  <!-- Header y Navegación -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center space-x-2">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+        </svg>
+        <span class="text-xl font-bold text-gray-900 font-montserrat">Reinventa50+</span>
+      </div>
+      <nav class="hidden md:flex space-x-8">
+        <a href="#inicio" class="text-gray-700 hover:text-blue-600 font-medium">Inicio</a>
+        <a href="#beneficios" class="text-gray-700 hover:text-blue-600 font-medium">Beneficios</a>
+        <a href="#testimonios" class="text-gray-700 hover:text-blue-600 font-medium">Testimonios</a>
+        <a href="#como-funciona" class="text-gray-700 hover:text-blue-600 font-medium">Cómo funciona</a>
+        <a href="#contacto" class="text-gray-700 hover:text-blue-600 font-medium">Contacto</a>
+      </nav>
+      <button id="menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+    <!-- Menú móvil -->
+    <div id="mobile-menu" class="hidden bg-white border-t md:hidden">
+      <div class="px-6 py-4 space-y-3">
+        <a href="#inicio" class="block text-gray-700 hover:text-blue-600 font-medium">Inicio</a>
+        <a href="#beneficios" class="block text-gray-700 hover:text-blue-600 font-medium">Beneficios</a>
+        <a href="#testimonios" class="block text-gray-700 hover:text-blue-600 font-medium">Testimonios</a>
+        <a href="#como-funciona" class="block text-gray-700 hover:text-blue-600 font-medium">Cómo funciona</a>
+        <a href="#contacto" class="block text-gray-700 hover:text-blue-600 font-medium">Contacto</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="inicio" class="relative py-24 md:py-32 overflow-hidden">
+    <div class="absolute inset-0 bg-black opacity-20"></div>
+    <div class="absolute inset-0 hero-bg"></div>
+    
+    <div class="container mx-auto px-6 relative z-10">
+      <div class="max-w-3xl text-white text-center">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold font-montserrat mb-6">
+          Reinventa tu carrera después de los 50
+        </h1>
+        <p class="text-lg md:text-xl mb-8 text-blue-100">
+          Si estás desempleado y sientes que el mercado te ha olvidado, este es tu momento. 
+          Te acompañamos paso a paso para que recuperes tu confianza, habilidades y oportunidades.
+        </p>
+        <a href="#contacto" class="inline-block btn-primary">
+          Empieza hoy gratis
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección: ¿Por qué funciona? -->
+  <section id="por-que-funciona" class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold font-montserrat text-gray-900 mb-6">¿Por qué funciona?</h2>
+        <p class="text-lg text-gray-600">
+          No es solo un programa más. Es una estrategia basada en datos, experiencia y resultados reales.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="card bg-gradient-to-br from-blue-50 to-indigo-50 p-6 text-center">
+          <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">92% de éxito</h3>
+          <p class="text-gray-600">De nuestros participantes encuentran empleo o freelance en menos de 3 meses.</p>
+        </div>
+
+        <div class="card bg-gradient-to-br from-green-50 to-emerald-50 p-6 text-center">
+          <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Actualización real</h3>
+          <p class="text-gray-600">Habilidades digitales actualizadas con IA, LinkedIn, entrevistas y branding personal.</p>
+        </div>
+
+        <div class="card bg-gradient-to-br from-purple-50 to-violet-50 p-6 text-center">
+          <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Red de apoyo</h3>
+          <p class="text-gray-600">Acceso a mentores, grupos de trabajo y eventos exclusivos para profesionales mayores.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección: Cómo funciona -->
+  <section id="como-funciona" class="py-16 bg-gray-50">
+    <div class="container mx-auto px-6">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold font-montserrat text-gray-900 mb-6">Nuestro proceso paso a paso</h2>
+        <p class="text-lg text-gray-600">
+          Un plan claro, estructurado y adaptado a tu situación personal.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="text-center p-6">
+          <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl font-bold text-blue-600">1</span>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Evaluación personal</h3>
+          <p class="text-gray-600">Análisis de tu experiencia, habilidades y objetivos laborales.</p>
+        </div>
+
+        <div class="text-center p-6">
+          <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl font-bold text-green-600">2</span>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Actualización digital</h3>
+          <p class="text-gray-600">Curso práctico sobre LinkedIn, CV moderno y herramientas de IA.</p>
+        </div>
+
+        <div class="text-center p-6">
+          <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl font-bold text-purple-600">3</span>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Entrevistas y red</h3>
+          <p class="text-gray-600">Simulaciones de entrevistas, coaching y acceso a redes de empleo.</p>
+        </div>
+
+        <div class="text-center p-6">
+          <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl font-bold text-orange-600">4</span>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Plaza de trabajo</h3>
+          <p class="text-gray-600">Apoyo continuo hasta que consigues tu nuevo empleo o proyecto.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Beneficios -->
+  <section id="beneficios" class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold font-montserrat text-gray-900 mb-6">¿Qué obtienes con <span class="text-blue-600">Reinventa50+</span>?</h2>
+        <p class="text-lg text-gray-600">Un programa diseñado especialmente para profesionales mayores de 50 años que buscan una nueva etapa.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-10">
+        <!-- Beneficio 1 -->
+        <div class="card bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Orientación Personalizada</h3>
+          <p class="text-gray-600">Un coach asignado te guiará en tu proceso de reinserción laboral, adaptado a tu experiencia y objetivos.</p>
+        </div>
+
+        <!-- Beneficio 2 -->
+        <div class="card bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 bg-green-100 text-green-600 rounded-lg flex items-center justify-center mb-5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Actualización de Habilidades</h3>
+          <p class="text-gray-600">Accede a cursos breves y prácticos sobre herramientas digitales, LinkedIn, entrevistas y empleabilidad moderna.</p>
+        </div>
+
+        <!-- Beneficio 3 -->
+        <div class="card bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-lg flex items-center justify-center mb-5">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Red de Apoyo y Mentores</h3>
+          <p class="text-gray-600">Conecta con otros profesionales en tu situación y con mentores que ya han superado este reto.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Testimonios -->
+  <section id="testimonios" class="py-16 bg-gray-50">
+    <div class="container mx-auto px-6">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold font-montserrat text-gray-900 mb-6">Historias reales de transformación</h2>
+        <p class="text-lg text-gray-600">Profesionales como tú que volvieron a creer en su futuro.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-10">
+        <!-- Testimonio 1 -->
+        <div class="card bg-white p-8 rounded-xl shadow-sm">
+          <div class="flex items-center mb-5">
+            <img src="maria.jpg" alt="María, 54 años" class="w-14 h-14 rounded-full object-cover mr-4">
+            <div>
+              <h4 class="font-bold text-gray-900">María, 54 años</h4>
+              <p class="text-sm text-gray-500">Ex directora financiera</p>
+            </div>
+          </div>
+          <blockquote class="text-gray-700 italic">
+            "Después de 8 meses sin trabajo, sentía que mi carrera había terminado. Reinventa50+ me ayudó a redactar mi CV, mejorar mi perfil de LinkedIn y prepararme para entrevistas. Hoy tengo un nuevo empleo y más confianza que nunca."
+          </blockquote>
+        </div>
+
+        <!-- Testimonio 2 -->
+        <div class="card bg-white p-8 rounded-xl shadow-sm">
+          <div class="flex items-center mb-5">
+            <img src="antonio.jpg" alt="Antonio, 58 años" class="w-14 h-14 rounded-full object-cover mr-4">
+            <div>
+              <h4 class="font-bold text-gray-900">Antonio, 58 años</h4>
+              <p class="text-sm text-gray-500">Ingeniero industrial</p>
+            </div>
+          </div>
+          <blockquote class="text-gray-700 italic">
+            "El programa me dio herramientas que no conocía: cómo usar la IA en mi búsqueda, cómo destacar mi experiencia sin sonar 'viejo'. Hoy trabajo freelance y tengo más proyectos que antes."
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Contacto / Formulario -->
+  <section id="contacto" class="py-20 bg-white">
+    <div class="container mx-auto px-6">
+      <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden">
+        <div class="md:flex">
+          <div class="md:w-1/2 bg-gradient-to-r from-blue-50 to-teal-50 p-10">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4 font-montserrat">Listo para reinventarte</h2>
+            <p class="text-gray-600 mb-6">
+              Completa el formulario y te contactaremos en menos de 24 horas para comenzar tu plan personalizado.
+            </p>
+            <div class="flex items-center text-gray-700">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+              <span>jamilibia@tutamail.com</span>
+            </div>
+          </div>
+          <div class="md:w-1/2 p-10">
+            <form id="contact-form" action="#" method="POST" class="space-y-6">
+              <div>
+                <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Nombre completo</label>
+                <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Tu nombre">
+              </div>
+              <div>
+                <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Correo electrónico</label>
+                <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="tu@correo.com">
+              </div>
+              <div>
+                <label for="age" class="block text-sm font-medium text-gray-700 mb-1">Edad</label>
+                <input type="number" id="age" name="age" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="50">
+              </div>
+              <div>
+                <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Cuéntanos tu situación</label>
+                <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="¿Qué estás buscando? ¿Qué dificultades tienes?"></textarea>
+              </div>
+              <button type="submit" class="w-full btn-primary">
+                Enviar solicitud
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-12">
+    <div class="container mx-auto px-6 text-center">
+      <div class="flex items-center justify-center space-x-2 mb-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+        </svg>
+        <span class="text-white font-bold text-lg font-montserrat">Reinventa50+</span>
+      </div>
+      <p class="mb-4">Ayudando a profesionales mayores a reinventar su carrera desde 2024.</p>
+      <div class="text-sm">
+        &copy; 2025 Reinventa50+. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script para el menú móvil -->
+  <script>
+    document.getElementById('menu-btn').addEventListener('click', function() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    });
+
+    // Simulación de envío del formulario
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const formData = new FormData(this);
+      const data = Object.fromEntries(formData);
+      
+      alert(`¡Gracias, ${data.name}! Tu mensaje ha sido enviado.\nTe contactaremos en menos de 24 horas a ${data.email}.`);
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>
